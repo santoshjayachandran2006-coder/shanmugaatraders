@@ -1,0 +1,9 @@
+*{
+    font-family: 'poppins',sans-serif;
+}
+.banner{
+    background-image: url(/portfolio/portfolio\ performer.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 200px;
+}
